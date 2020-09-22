@@ -1,4 +1,4 @@
-MusicBase, a Bandcamp clone, is a music distribution application that allows artists to upload their own music for other users to listen to and download
+MusicBase, a Bandcamp clone, is a music distribution application that allows artists to upload their own music for other users to listen to and download.
 
 1. Hosting on Heroku
 2. New account creation and login
