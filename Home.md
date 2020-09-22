@@ -1,4 +1,4 @@
-<a>MusicBase Live (Heroku)</a>
+<a href="#">MusicBase Live (Heroku)</a>
 
 * <a href="MVP-List">MVP list</a>
 * <a href="Schema">Schema</a>
