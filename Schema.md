@@ -1,7 +1,7 @@
-* Users
-** Username
-* 			○ Email
-* 			○ Country
+Users
+Username
+Email
+Country
 * 			○ Description
 * 			○ Photo (file)
 * 			○ Password_digest
