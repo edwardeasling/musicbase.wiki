@@ -6,7 +6,7 @@ MusicBase, a Bandcamp clone, is a music distribution application that allows art
 3. Artist pages and releases
 	* Logged in users can create releases and tag genres to them
 	* Homepage displays a selection of random releases
-        * User page displays artist details and all releases by the user
+	* User page displays artist details and all releases by the user
 4. Release pages, tracks, and song player
 	* Logged in users can add tracks to a release they uploaded
 	* Each release has its own page that shows release details, lists all tracks, and allows tracks to be played
