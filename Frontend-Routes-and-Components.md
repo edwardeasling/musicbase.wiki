@@ -1,6 +1,7 @@
 **Root**
 * App
   * Navbar
+    * Greeting
     * SearchForm
   * [routes]
   * Footer
